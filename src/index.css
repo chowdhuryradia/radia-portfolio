@@ -1,0 +1,163 @@
+:root {
+  --color-primary: #e5e5e0;
+  --color-dark-lava: #393632;
+  --color-sage-gray: #8b8b73;
+  --color-gold: #cfa355;
+
+  --font-main: "Inter", Arial, Helvetica, sans-serif;
+}
+
+
+/* ================================
+   BASE
+================================ */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+
+  background: #e5e5e0;  /*full body*/
+  color: #000; /*servicesummary,contact summarry r text color*/
+
+  overflow-x: hidden;
+
+  font-family: var(--font-main);
+}
+
+
+/* ================================
+   CLIP PATH
+================================ */
+
+.clip-path {
+  clip-path: polygon(
+    0 100%,
+    100% 100%,
+    100% 100%,
+    0 100%
+  );
+}
+
+
+/* ================================
+   BANNER TEXT
+================================ */
+
+.banner-text-responsive {
+  font-size: 68px;
+  line-height: 2.25rem;
+}
+
+@media (min-width: 640px) {
+  .banner-text-responsive {
+    font-size: 118px;
+    line-height: 4rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .banner-text-responsive {
+    font-size: 126px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .banner-text-responsive {
+    font-size: 152px;
+    line-height: 5rem;
+  }
+}
+
+
+/* ================================
+   VALUE TEXT
+================================ */
+
+.value-text-responsive {
+  font-size: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .value-text-responsive {
+    font-size: 26px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .value-text-responsive {
+    font-size: 32px;
+  }
+}
+
+
+/* ================================
+   MARQUEE TEXT
+================================ */
+
+.marquee-text-responsive {
+  font-size: 28px;
+}
+
+@media (min-width: 640px) {
+  .marquee-text-responsive {
+    font-size: 36px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .marquee-text-responsive {
+    font-size: 42px;
+  }
+}
+
+
+/* ================================
+   CONTACT TEXT
+================================ */
+
+.contact-text-responsive {
+  font-size: 42px;
+}
+
+@media (min-width: 640px) {
+  .contact-text-responsive {
+    font-size: 52px;
+  }
+}
+
+@media (min-width: 768px) {
+  .contact-text-responsive {
+    font-size: 62px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .contact-text-responsive {
+    font-size: 100px;
+  }
+}
+
+
+/* ================================
+   MARQUEE ANIMATION
+================================ */
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(
+      calc(-100% - var(--gap))
+    );
+  }
+}
+
+.animate-marquee {
+  animation: marquee 40s infinite linear;
+}

@@ -1,0 +1,135 @@
+.animated-header-section {
+  width: 100%;
+  max-width: 100%;
+}
+
+.animated-header-clip {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+}
+
+.animated-header-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2.5rem;
+  padding-top: 4rem;
+}
+
+.animated-header-subtitle {
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+
+  font-size: 0.75rem;
+  line-height: 1rem;
+  font-weight: 300;
+
+  letter-spacing: 0.25rem;
+  text-transform: uppercase;
+}
+
+.animated-header-title-wrapper {
+  width: 100%;
+  min-width: 0;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+.animated-header-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+
+  width: 100%;
+  max-width: 100%;
+
+  column-gap: 0.75rem;
+  row-gap: 0.25rem;
+
+  margin: 0;
+
+  font-size: clamp(1.8rem, 7.2vw, 7rem);
+  line-height: 1.1;
+  font-weight: 400;
+
+  letter-spacing: -0.025em;
+  text-transform: uppercase;
+}
+
+.animated-header-title-part {
+  white-space: nowrap;
+}
+
+.animated-header-bottom {
+  position: relative;
+
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+.animated-header-line {
+  position: absolute;
+  left: 0;
+  right: 0;
+
+  border-top: 2px solid;
+}
+
+.animated-header-text {
+  padding-top: 2.5rem;
+  padding-bottom: 2.5rem;
+
+  text-align: right;
+}
+
+.animated-header-description {
+  font-weight: 300;
+  text-transform: uppercase;
+}
+.animated-header-white {
+  color: #ffffff;
+}
+
+.animated-header-black {
+  color: #000000;
+}
+
+/* Small screens and above — Tailwind's sm breakpoint */
+@media (min-width: 640px) {
+  .animated-header-content {
+    gap: 3rem;
+  }
+
+  .animated-header-subtitle {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+
+    letter-spacing: 0.5rem;
+  }
+
+  .animated-header-title-wrapper {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+
+  .animated-header-bottom {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+
+  .animated-header-text {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+}
+
+
+/* Medium screens — Tailwind's md breakpoint */
+@media (min-width: 768px) {
+  .animated-header-text {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+  }
+}

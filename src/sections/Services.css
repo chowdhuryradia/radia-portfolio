@@ -1,0 +1,156 @@
+
+/* Main Services Section */
+.services-section {
+  min-height: 100vh;
+  background-color: #000;
+  border-radius: 32px 32px 0 0;
+}
+
+/* Sticky Service Cards */
+.service-card {
+  position: sticky;
+  padding: 24px 40px 48px;
+  color: #fff;
+  background-color: #000;
+  border-top: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Card Content */
+.service-card-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  font-weight: 300;
+}
+
+/* Service Information */
+.service-card-info {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+}
+
+/* Service Title */
+.service-card-title {
+  font-size: 36px;
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+/* Service Description */
+.service-card-description {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 20px;
+  line-height: 1.7;
+  letter-spacing: 0.08em;
+  text-wrap: pretty;
+}
+
+/* List of Services */
+.service-items {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 24px;
+}
+
+/* Individual Service Item */
+.service-item-title {
+  display: flex;
+  align-items: baseline;
+  font-size: inherit;
+  font-weight: 300;
+  line-height: 1.5;
+}
+
+/* Number Before Each Item */
+.service-item-number {
+  flex-shrink: 0;
+  margin-right: 48px;
+  color: rgba(255, 255, 255, 0.3);
+  font-size: 18px;
+}
+
+/* Divider Between Items */
+.service-item-divider {
+  width: 100%;
+  height: 1px;
+  margin: 8px 0;
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+  .service-card-title {
+    font-size: 48px;
+  }
+
+  .service-card-description {
+    font-size: 24px;
+  }
+
+  .service-items {
+    font-size: 30px;
+    gap: 16px;
+  }
+}
+
+/* Tablet */
+@media (max-width: 767px) {
+  .service-card {
+    padding: 24px 24px 40px;
+  }
+
+  .service-card-title {
+    font-size: 32px;
+  }
+
+  .service-card-description {
+    font-size: 18px;
+    letter-spacing: 0.04em;
+  }
+
+  .service-items {
+    font-size: 22px;
+  }
+
+  .service-item-number {
+    margin-right: 24px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .services-section {
+    border-radius: 24px 24px 0 0;
+  }
+
+  .service-card {
+    padding: 20px 16px 32px;
+  }
+
+  .service-card-info {
+    gap: 20px;
+  }
+
+  .service-card-title {
+    font-size: 28px;
+  }
+
+  .service-card-description {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  .service-items {
+    font-size: 18px;
+  }
+
+  .service-item-number {
+    margin-right: 16px;
+    font-size: 14px;
+  }
+}

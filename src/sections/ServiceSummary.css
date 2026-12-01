@@ -1,0 +1,86 @@
+
+/* Main Section */
+.service-summary {
+  margin: 80px 0;
+  padding: 32px 0;
+  overflow: hidden;
+  text-align: center;
+  font-weight: 300;
+  line-height: 1.1;
+}
+
+/* Common Title Style */
+.service-title {
+  width: max-content;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+/* First and Fourth Titles */
+.service-title-1,
+.service-title-4 {
+  font-size: clamp(2rem, 7vw, 6rem);
+}
+
+/* Second Title */
+.service-title-2 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px 12px;
+  font-size: clamp(1.8rem, 6vw, 5.5rem);
+}
+
+/* Third Title */
+.service-title-3 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px 12px;
+  font-size: clamp(1.6rem, 5.5vw, 5rem);
+}
+
+/* Emphasized Text */
+.service-emphasis {
+  font-weight: 400;
+}
+
+/* Italic Text */
+.service-italic {
+  font-style: italic;
+}
+
+/* Yellow Divider */
+.service-divider {
+  flex-shrink: 0;
+  width: 40px;
+  height: 4px;
+  background-color: #eab308;
+}
+
+/* Tablet and Desktop */
+@media (min-width: 768px) {
+  .service-divider {
+    width: 128px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .service-summary {
+    margin: 48px 0;
+    padding: 24px 0;
+  }
+
+  .service-title-2,
+  .service-title-3 {
+    gap: 8px;
+  }
+
+  .service-divider {
+    width: 24px;
+    height: 3px;
+  }
+}

@@ -1,0 +1,99 @@
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+.about-section {
+  min-height: 100vh;
+  background-color: #000;
+  color: rgba(255, 255, 255, 0.6);
+  border-radius: 0 0 2rem 2rem;
+  overflow: hidden;
+}
+
+/* =========================
+   CONTENT LAYOUT
+========================= */
+
+.about-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3rem;
+  padding: 0 2.5rem 4rem;
+  font-size: 1.25rem;
+  font-weight: 300;
+  letter-spacing: 0.025em;
+}
+
+/* =========================
+   ABOUT IMAGE
+========================= */
+
+.about-image {
+  display: block;
+  width: 100%;
+  max-width: 28rem;
+  height: auto;
+  object-fit: cover;
+  border-radius: 1.5rem;
+}
+
+/* =========================
+   ABOUT DESCRIPTION
+========================= */
+
+.about-description {
+  width: 100%;
+  line-height: 1.7;
+}
+
+.about-text-lines {
+  width: 100%;
+}
+
+/* =========================
+   TABLET AND DESKTOP
+========================= */
+
+@media (min-width: 768px) {
+  .about-content {
+    font-size: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .about-content {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 4rem;
+    font-size: 1.75rem;
+  }
+
+  .about-image {
+    width: 42%;
+    max-width: 32rem;
+    flex-shrink: 0;
+  }
+
+  .about-description {
+    flex: 1;
+  }
+}
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 480px) {
+  .about-content {
+    gap: 2rem;
+    padding: 0 1.25rem 3rem;
+    font-size: 1rem;
+  }
+
+  .about-image {
+    border-radius: 1rem;
+  }
+}

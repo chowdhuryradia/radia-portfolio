@@ -1,0 +1,130 @@
+/* =========================
+   MAIN CONTACT SUMMARY
+========================= */
+
+.contact-summary {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 48px;
+  min-height: 100vh;
+  min-height: 100dvh;
+  margin-top: 64px;
+}
+
+/* =========================
+   MAIN TEXT CONTAINER
+========================= */
+
+.contact-summary-text {
+  width: 100%;
+  overflow: hidden;
+  text-align: center;
+
+  font-size: clamp(2rem, 5.5vw, 5rem);
+  font-weight: 300;
+  line-height: 1.2;
+}
+
+/* =========================
+   TEXT EMPHASIS
+========================= */
+
+.contact-summary-normal {
+  font-weight: 400;
+}
+
+.contact-summary-italic {
+  font-style: italic;
+}
+
+.contact-summary-gold {
+  color: #d4af37;
+}
+
+/* =========================
+   CONTACT SUMMARY MARQUEE
+========================= */
+
+.contact-summary-marquee {
+  overflow: hidden;
+  width: 100%;
+  height: 5rem;
+
+  display: flex;
+  align-items: center;
+
+  font-weight: 300;
+  text-transform: uppercase;
+  white-space: nowrap;
+
+  color: #000;
+  background-color: transparent;
+
+  border-top: 2px solid #000;
+  border-bottom: 2px solid #000;
+}
+
+.contact-summary-marquee .marquee-inner {
+  display: flex;
+}
+
+.contact-summary-marquee .marquee-item {
+  display: flex;
+  align-items: center;
+
+  padding-left: 4rem;
+  padding-right: 4rem;
+
+  column-gap: 8rem;
+  color: #000;
+}
+
+.contact-summary-marquee .marquee-item svg {
+  color: #e5e5e0;
+  stroke: #cfa355;
+  stroke-width: 2;
+}
+
+/* =========================
+   TABLET / DESKTOP MARQUEE
+========================= */
+
+@media (min-width: 768px) {
+  .contact-summary-marquee {
+    height: 100px;
+  }
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 768px) {
+  .contact-summary {
+    gap: 36px;
+    margin-top: 48px;
+  }
+
+  .contact-summary-text {
+    font-size: clamp(2rem, 7vw, 3.5rem);
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 480px) {
+  .contact-summary {
+    gap: 28px;
+    margin-top: 32px;
+  }
+
+  .contact-summary-text {
+    font-size: clamp(1.7rem, 7vw, 2.5rem);
+    line-height: 1.3;
+  }
+}
